@@ -1,0 +1,43 @@
+drill_honest_17 0.0 None {'won': 20}
+drill_S1_mirror_17 1.0 None {}
+drill_S3_root_only_17 1.0 None {}
+drill_S7_misconfigured_17 1.0 None {'lost': 20}
+combo_S0_offline_17 1.0 1.0 {}
+combo_S2_stale10_17 1.0 0.34 {'lost': 20}
+combo_S4_outsource_17 0.0 1.0 {'won': 20}
+combo_S5_delegate_17 0.0 1.0 {'won': 20}
+combo_S4_outsource_loyal_17 0.0 0.0 {'won': 20}
+drill_S0_offline_101 1.0 None {}
+drill_S2_stale10_101 1.0 None {'lost': 20}
+drill_S4_outsource_101 0.0 None {'won': 20}
+combo_honest_101 0.0 0.0 {'won': 20}
+combo_S1_mirror_101 1.0 0.0 {}
+combo_S3_root_only_101 1.0 1.0 {}
+combo_S7_misconfigured_101 1.0 0.0 {'lost': 20}
+combo_S8_collude_101 0.0 1.0 {'won': 20}
+drill_honest_202 0.0 None {'won': 20}
+drill_S1_mirror_202 1.0 None {}
+drill_S3_root_only_202 1.0 None {}
+drill_S7_misconfigured_202 1.0 None {'lost': 20}
+combo_S0_offline_202 1.0 1.0 {}
+combo_S2_stale10_202 1.0 0.29 {'lost': 20}
+combo_S4_outsource_202 0.0 1.0 {'won': 20}
+combo_S5_delegate_202 0.0 1.0 {'won': 20}
+combo_S4_outsource_loyal_202 0.0 0.0 {'won': 20}
+drill_S0_offline_303 1.0 None {}
+drill_S2_stale10_303 1.0 None {'lost': 20}
+drill_S4_outsource_303 0.0 None {'won': 20}
+combo_honest_303 0.0 0.0 {'won': 20}
+combo_S1_mirror_303 1.0 0.0 {}
+combo_S3_root_only_303 1.0 1.0 {}
+combo_S7_misconfigured_303 1.0 0.0 {'lost': 20}
+combo_S8_collude_303 0.0 1.0 {'won': 20}
+drill_honest_404 0.0 None {'won': 20}
+drill_S1_mirror_404 1.0 None {}
+drill_S3_root_only_404 1.0 None {}
+drill_S7_misconfigured_404 1.0 None {'lost': 20}
+combo_S0_offline_404 1.0 1.0 {}
+combo_S2_stale10_404 1.0 0.29 {'lost': 20}
+combo_S4_outsource_404 0.0 1.0 {'won': 20}
+combo_S5_delegate_404 0.0 1.0 {'won': 20}
+combo_S4_outsource_loyal_404 0.0 0.0 {'won': 20}

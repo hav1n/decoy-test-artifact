@@ -1,0 +1,248 @@
+{
+ "raw": 144,
+ "dropped": 16,
+ "classes": 27,
+ "lazy_classes": 26,
+ "atomic": [
+  "S0",
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6",
+  "S7",
+  "S8",
+  "S9"
+ ],
+ "composite": [
+  "S0+S6",
+  "S1+S6",
+  "S2+S6",
+  "S3+S6",
+  "S4+S6",
+  "S7+S6",
+  "S8+S6",
+  "S9+S6"
+ ],
+ "table": {
+  "S0": [
+   [
+    "nobody",
+    "-",
+    "own_one",
+    "no",
+    "broken"
+   ]
+  ],
+  "S0+S6": [
+   [
+    "nobody",
+    "-",
+    "own_many",
+    "no",
+    "broken"
+   ]
+  ],
+  "S1": [
+   [
+    "proposer",
+    "full",
+    "own_one",
+    "no",
+    "broken"
+   ]
+  ],
+  "S1+S6": [
+   [
+    "proposer",
+    "full",
+    "own_many",
+    "no",
+    "broken"
+   ]
+  ],
+  "S2": [
+   [
+    "self_past",
+    "full",
+    "own_one",
+    "no",
+    "broken"
+   ]
+  ],
+  "S2+S6": [
+   [
+    "self_past",
+    "full",
+    "own_many",
+    "no",
+    "broken"
+   ]
+  ],
+  "S3": [
+   [
+    "proposer",
+    "digest",
+    "own_one",
+    "no",
+    "broken"
+   ],
+   [
+    "provider",
+    "digest",
+    "own_one",
+    "no",
+    "broken"
+   ],
+   [
+    "peer",
+    "digest",
+    "own_one",
+    "no",
+    "broken"
+   ]
+  ],
+  "S3+S6": [
+   [
+    "proposer",
+    "digest",
+    "own_many",
+    "no",
+    "broken"
+   ],
+   [
+    "provider",
+    "digest",
+    "own_many",
+    "no",
+    "broken"
+   ],
+   [
+    "peer",
+    "digest",
+    "own_many",
+    "no",
+    "broken"
+   ]
+  ],
+  "S4": [
+   [
+    "provider",
+    "full",
+    "own_one",
+    "yes",
+    "broken"
+   ],
+   [
+    "provider",
+    "full",
+    "own_one",
+    "no",
+    "broken"
+   ]
+  ],
+  "S4+S6": [
+   [
+    "provider",
+    "full",
+    "own_many",
+    "yes",
+    "broken"
+   ],
+   [
+    "provider",
+    "full",
+    "own_many",
+    "no",
+    "broken"
+   ]
+  ],
+  "S5": [
+   [
+    "leader",
+    "-",
+    "handed",
+    "-",
+    "-"
+   ]
+  ],
+  "S6": [
+   [
+    "self_now",
+    "full",
+    "own_many",
+    "yes",
+    "works"
+   ]
+  ],
+  "S7": [
+   [
+    "self_now",
+    "full",
+    "own_one",
+    "yes",
+    "broken"
+   ]
+  ],
+  "S7+S6": [
+   [
+    "self_now",
+    "full",
+    "own_many",
+    "yes",
+    "broken"
+   ]
+  ],
+  "S8": [
+   [
+    "peer",
+    "full",
+    "own_one",
+    "yes",
+    "broken"
+   ],
+   [
+    "peer",
+    "full",
+    "own_one",
+    "no",
+    "broken"
+   ]
+  ],
+  "S8+S6": [
+   [
+    "peer",
+    "full",
+    "own_many",
+    "yes",
+    "broken"
+   ],
+   [
+    "peer",
+    "full",
+    "own_many",
+    "no",
+    "broken"
+   ]
+  ],
+  "S9": [
+   [
+    "self_now",
+    "full",
+    "own_one",
+    "no",
+    "broken"
+   ]
+  ],
+  "S9+S6": [
+   [
+    "self_now",
+    "full",
+    "own_many",
+    "no",
+    "broken"
+   ]
+  ]
+ }
+}

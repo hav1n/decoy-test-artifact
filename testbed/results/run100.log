@@ -1,0 +1,36 @@
+rat    honest             ○ 0% {'passed': 100}
+rat    S0_offline         ● 100% {'timeout': 100}
+rat    S1_mirror          ○ 0% {'passed': 100}
+rat    S2_stale10         ◐ 46% {'slashed': 46, 'passed': 54}
+rat    S3_root_only       ● 100% {'timeout': 100}
+rat    S4_outsource       ○ 0% {'passed': 100}
+rat    S5_delegate        ○ 0% {'passed': 100}
+rat    S7_misconfigured   ○ 0% {'passed': 100}
+rat    S8_collude         ○ 0% {'passed': 100}
+kbrat  honest             ○ 0% {'passed': 100}
+kbrat  S0_offline         ● 100% {'timeout': 100}
+kbrat  S1_mirror          ○ 0% {'passed': 100}
+kbrat  S2_stale10         ◐ 47% {'passed': 53, 'slashed': 47}
+kbrat  S3_root_only       ● 100% {'timeout': 100}
+kbrat  S4_outsource       ● 100% {'seized': 100}
+kbrat  S5_delegate        ● 100% {'seized': 100}
+kbrat  S7_misconfigured   ○ 0% {'passed': 100}
+kbrat  S8_collude         ● 100% {'seized': 100}
+decoy  honest             ○ 0% {'passed': 100}
+decoy  S0_offline         ● 100% {'timeout': 100}
+decoy  S1_mirror          ● 100% {'passed': 80, 'slashed': 20}
+decoy  S2_stale10         ● 100% {'slashed': 80, 'passed': 20}
+decoy  S3_root_only       ● 100% {'passed': 80, 'slashed': 20}
+decoy  S4_outsource       ○ 0% {'passed': 100}
+decoy  S5_delegate        ○ 0% {'passed': 100}
+decoy  S7_misconfigured   ○ 0% {'passed': 100}
+decoy  S8_collude         ○ 0% {'passed': 100}
+pod    honest             ○ eval=100 wins=32 rewarded=21 slashed=0 (fraud wins 6, slashed 0)
+pod    S0_offline         ● eval=0 wins=0 rewarded=0 slashed=0 (fraud wins 0, slashed 0)
+pod    S1_mirror          ◐ eval=100 wins=33 rewarded=15 slashed=4 (fraud wins 4, slashed 4)
+pod    S2_stale10         ◐ eval=100 wins=40 rewarded=0 slashed=21 (fraud wins 5, slashed 5)
+pod    S3_root_only       ◐ eval=100 wins=33 rewarded=15 slashed=4 (fraud wins 4, slashed 4)
+pod    S4_outsource       ○ eval=100 wins=32 rewarded=21 slashed=0 (fraud wins 6, slashed 0)
+pod    S6_sybil           ○ eval=100 wins=32 rewarded=21 slashed=0 (fraud wins 6, slashed 0)
+pod    S7_misconfigured   ○ eval=100 wins=32 rewarded=21 slashed=0 (fraud wins 6, slashed 0)
+wrote results/matrix.{json,md}

@@ -1,0 +1,2 @@
+{'mechanism': 'drill', 'epochs': 400, 'operator_selected': 160, 'share': 0.4, 'penalized': 0, 'stake_share': 0.25, 'identity_share': 0.4}
+{'mechanism': 'combo', 'epochs': 400, 'operator_selected': 160, 'share': 0.4, 'penalized': 0, 'stake_share': 0.25, 'identity_share': 0.4}

@@ -1,0 +1,196 @@
+{
+ "base_commit": 77711,
+ "rat_untriggered_commit": 88859,
+ "rat_triggered": {
+  "commit": 278378,
+  "respond": 74301,
+  "settle": 36195,
+  "_n": {
+   "commit": 30,
+   "respond": 30,
+   "settle": 30
+  }
+ },
+ "kbrat_untriggered_commit": 88881,
+ "kbrat_triggered": {
+  "commit": 274492,
+  "commit_answer": 75721,
+  "reveal": 115496,
+  "settle": 38410,
+  "_n": {
+   "commit": 30,
+   "commit_answer": 30,
+   "reveal": 30,
+   "settle": 30
+  }
+ },
+ "decoy_untriggered_commit": 88859,
+ "decoy_triggered": {
+  "commit": 273661,
+  "verdict": 41254,
+  "settle": 70677,
+  "precommit": 146814,
+  "reveal": 135436,
+  "_n": {
+   "commit": 30,
+   "verdict": 30,
+   "settle": 30,
+   "precommit": 10,
+   "reveal": 10
+  }
+ },
+ "pod": {
+  "commit": 148763,
+  "claim": 162998,
+  "settle": 92278,
+  "_n": {
+   "commit": 60,
+   "claim": 105,
+   "settle": 60
+  }
+ },
+ "pod_claims_per_epoch": 1.75,
+ "scale": {
+  "rat|100": {
+   "commit": 278795,
+   "respond": 74312,
+   "settle": 36182,
+   "dispute_noninclusion": 116201,
+   "_n": {
+    "commit": 16,
+    "respond": 16,
+    "settle": 16,
+    "dispute_noninclusion": 1
+   }
+  },
+  "rat|400": {
+   "commit": 278796,
+   "respond": 74302,
+   "settle": 36132,
+   "dispute_noninclusion": 118028,
+   "_n": {
+    "commit": 16,
+    "respond": 16,
+    "settle": 16,
+    "dispute_noninclusion": 5
+   }
+  },
+  "rat|1600": {
+   "commit": 278796,
+   "respond": 74298,
+   "settle": 36107,
+   "dispute_noninclusion": 124357,
+   "_n": {
+    "commit": 16,
+    "respond": 16,
+    "settle": 16,
+    "dispute_noninclusion": 7
+   }
+  },
+  "rat|6400": {
+   "commit": 278796,
+   "respond": 74300,
+   "settle": 36107,
+   "dispute_noninclusion": 125157,
+   "_n": {
+    "commit": 16,
+    "respond": 16,
+    "settle": 16,
+    "dispute_noninclusion": 7
+   }
+  },
+  "rat|25600": {
+   "commit": 278795,
+   "respond": 74300,
+   "settle": 36157,
+   "dispute_closer": 125266,
+   "_n": {
+    "commit": 16,
+    "respond": 16,
+    "settle": 16,
+    "dispute_closer": 3
+   }
+  },
+  "kbrat|100": {
+   "commit": 274909,
+   "commit_answer": 75721,
+   "reveal": 115491,
+   "settle": 38328,
+   "dispute_noninclusion": 123392,
+   "dispute_closer": 118253,
+   "_n": {
+    "commit": 16,
+    "commit_answer": 16,
+    "reveal": 16,
+    "settle": 16,
+    "dispute_noninclusion": 5,
+    "dispute_closer": 1
+   }
+  },
+  "kbrat|400": {
+   "commit": 274910,
+   "commit_answer": 75720,
+   "reveal": 115492,
+   "settle": 38314,
+   "dispute_closer": 120099,
+   "dispute_noninclusion": 127057,
+   "_n": {
+    "commit": 16,
+    "commit_answer": 16,
+    "reveal": 16,
+    "settle": 16,
+    "dispute_closer": 4,
+    "dispute_noninclusion": 3
+   }
+  },
+  "kbrat|1600": {
+   "commit": 274910,
+   "commit_answer": 75721,
+   "reveal": 115491,
+   "settle": 38355,
+   "dispute_closer": 121938,
+   "dispute_noninclusion": 130676,
+   "_n": {
+    "commit": 16,
+    "commit_answer": 16,
+    "reveal": 16,
+    "settle": 16,
+    "dispute_closer": 2,
+    "dispute_noninclusion": 2
+   }
+  },
+  "kbrat|6400": {
+   "commit": 274910,
+   "commit_answer": 75722,
+   "reveal": 115492,
+   "settle": 38328,
+   "dispute_closer": 123723,
+   "dispute_noninclusion": 134330,
+   "_n": {
+    "commit": 16,
+    "commit_answer": 16,
+    "reveal": 16,
+    "settle": 16,
+    "dispute_closer": 2,
+    "dispute_noninclusion": 4
+   }
+  },
+  "kbrat|25600": {
+   "commit": 274909,
+   "commit_answer": 75721,
+   "reveal": 115490,
+   "settle": 38369,
+   "dispute_closer": 125583,
+   "dispute_noninclusion": 137862,
+   "_n": {
+    "commit": 16,
+    "commit_answer": 16,
+    "reveal": 16,
+    "settle": 16,
+    "dispute_closer": 2,
+    "dispute_noninclusion": 1
+   }
+  }
+ },
+ "pod_rule": "smallest digest (deployed)"
+}

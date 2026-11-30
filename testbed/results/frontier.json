@@ -1,0 +1,37 @@
+[
+ {
+  "name": "RAT",
+  "level": "L1 state possession",
+  "usd_month": 55.75687435584
+ },
+ {
+  "name": "KB-RAT",
+  "level": "L1 state possession",
+  "usd_month": 61.438254550848
+ },
+ {
+  "name": "Decoy (+RAT sampling)",
+  "level": "L4 detection behaviour",
+  "usd_month": 75.30881611799
+ },
+ {
+  "name": "PoD-like (testbed)",
+  "level": "L1 root (claims L3)",
+  "usd_month": 2388.6267847848003
+ },
+ {
+  "name": "PoD (paper)",
+  "level": "L1 root (claims L3)",
+  "usd_month": 3746.5716960000004
+ },
+ {
+  "name": "ONTR (paper, prover only)",
+  "level": "L3 trace knowledge",
+  "usd_month": 6552.0
+ },
+ {
+  "name": "ONTR (paper, A=29 target)",
+  "level": "L3 trace knowledge",
+  "usd_month": 301000.0
+ }
+]

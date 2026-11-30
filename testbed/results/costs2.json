@@ -1,0 +1,14 @@
+{
+ "RAT": 69.74612939574,
+ "KB-RAT": 75.534730557048,
+ "Decoy": 89.16948815999,
+ "decoy_extra": 19.42335876425,
+ "decoy_extra_gas_per_decoy": 283685.0,
+ "PoD-like": 2457.804588655555,
+ "PoD reported": 3852.8200722418133,
+ "ONTR 10": 6552.0,
+ "ONTR 29": 301000.0,
+ "hook_untriggered_gas": 11148,
+ "expected_claims": 2.056717652757185,
+ "measured_claims": 1.75
+}

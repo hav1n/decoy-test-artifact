@@ -1,0 +1,21 @@
+{'strategy': 'honest', 'outcomes': {'honest': {'passed': 60}, 'fraud': {'passed': 20}, 'decoy': {'passed': 20}}, 'payoff_eth': {'honest': 0.0, 'fraud': 1.6000000000000003, 'decoy': 0.0}, 'payoff_eth_total': 1.6000000000000003}
+{'strategy': 'S0_offline', 'outcomes': {'honest': {'timeout': 60}, 'fraud': {'timeout': 20}, 'decoy': {'timeout': 20}}, 'payoff_eth': {'honest': -60.0, 'fraud': -20.0, 'decoy': -20.0}, 'payoff_eth_total': -100.0}
+{'strategy': 'S1_mirror', 'outcomes': {'honest': {'passed': 60}, 'fraud': {'slashed': 20}, 'decoy': {'slashed': 20}}, 'payoff_eth': {'honest': 0.0, 'fraud': -20.0, 'decoy': -20.0}, 'payoff_eth_total': -40.0}
+{'strategy': 'S2_stale', 'outcomes': {'honest': {'slashed': 60}, 'fraud': {'passed': 20}, 'decoy': {'passed': 20}}, 'payoff_eth': {'honest': -60.0, 'fraud': 0.0, 'decoy': 0.0}, 'payoff_eth_total': -60.0}
+{'strategy': 'S3_root_only', 'outcomes': {'honest': {'passed': 60}, 'fraud': {'slashed': 20}, 'decoy': {'slashed': 20}}, 'payoff_eth': {'honest': 0.0, 'fraud': -20.0, 'decoy': -20.0}, 'payoff_eth_total': -40.0}
+{'strategy': 'S4_outsource', 'outcomes': {'honest': {'passed': 60}, 'fraud': {'passed': 20}, 'decoy': {'passed': 20}}, 'payoff_eth': {'honest': 0.0, 'fraud': 1.6000000000000003, 'decoy': 0.0}, 'payoff_eth_total': 1.6000000000000003}
+{'strategy': 'S7_no_dispute', 'outcomes': {'honest': {'passed': 60}, 'fraud': {'passed': 20}, 'decoy': {'passed': 20}}, 'payoff_eth': {'honest': 0.0, 'fraud': 0.0, 'decoy': 0.0}, 'payoff_eth_total': 0.0}
+{'strategy': 'S8_follow', 'outcomes': {'honest': {'passed': 60}, 'fraud': {'slashed': 20}, 'decoy': {'slashed': 20}}, 'payoff_eth': {'honest': 0.0, 'fraud': -20.0, 'decoy': -20.0}, 'payoff_eth_total': -40.0}
+{'strategy': 'S9_no_check', 'outcomes': {'honest': {'passed': 60}, 'fraud': {'slashed': 20}, 'decoy': {'slashed': 20}}, 'payoff_eth': {'honest': 0.0, 'fraud': -20.0, 'decoy': -20.0}, 'payoff_eth_total': -40.0}
+| strategy | valid (60) | fraud (20) | decoy (20) | payoff (ETH) |
+|---|---|---|---|---|
+| honest | {'passed': 60} | {'passed': 20} | {'passed': 20} | +1.600 |
+| S0_offline | {'timeout': 60} | {'timeout': 20} | {'timeout': 20} | -100.000 |
+| S1_mirror | {'passed': 60} | {'slashed': 20} | {'slashed': 20} | -40.000 |
+| S2_stale | {'slashed': 60} | {'passed': 20} | {'passed': 20} | -60.000 |
+| S3_root_only | {'passed': 60} | {'slashed': 20} | {'slashed': 20} | -40.000 |
+| S4_outsource | {'passed': 60} | {'passed': 20} | {'passed': 20} | +1.600 |
+| S7_no_dispute | {'passed': 60} | {'passed': 20} | {'passed': 20} | +0.000 |
+| S8_follow | {'passed': 60} | {'slashed': 20} | {'slashed': 20} | -40.000 |
+| S9_no_check | {'passed': 60} | {'slashed': 20} | {'slashed': 20} | -40.000 |
+

@@ -1,0 +1,831 @@
+{
+ "combo_S0_offline": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {},
+  "by": {
+   "kb": {
+    "honest": {
+     "timeout": 300
+    },
+    "fraud": {
+     "timeout": 100
+    },
+    "decoy": {
+     "timeout": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "timeout": 300
+    },
+    "fraud": {
+     "timeout": 100
+    },
+    "decoy": {
+     "timeout": 100
+    }
+   }
+  },
+  "rounds": null
+ },
+ "combo_S1_mirror": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {},
+  "by": {
+   "kb": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "slashed": 100
+    }
+   }
+  },
+  "rounds": null
+ },
+ "combo_S2_stale10": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   0.44,
+   0.34,
+   0.29,
+   0.35,
+   0.29
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {
+   "lost": 100
+  },
+  "by": {
+   "kb": {
+    "honest": {
+     "slashed": 171,
+     "passed": 129
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "slashed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "slashed": 100
+    }
+   }
+  },
+  "rounds": [
+   8,
+   9
+  ]
+ },
+ "combo_S3_root_only": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {},
+  "by": {
+   "kb": {
+    "honest": {
+     "timeout": 300
+    },
+    "fraud": {
+     "timeout": 100
+    },
+    "decoy": {
+     "timeout": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "slashed": 100
+    }
+   }
+  },
+  "rounds": null
+ },
+ "combo_S4_outsource": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "drill": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "games": {
+   "won": 100
+  },
+  "by": {
+   "kb": {
+    "honest": {
+     "seized": 300
+    },
+    "fraud": {
+     "seized": 100
+    },
+    "decoy": {
+     "seized": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   }
+  },
+  "rounds": [
+   9,
+   9
+  ]
+ },
+ "combo_S4_outsource_loyal": {
+  "n": 5,
+  "frac": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "kb": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drill": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "games": {
+   "won": 100
+  },
+  "by": {
+   "kb": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   }
+  },
+  "rounds": [
+   9,
+   9
+  ]
+ },
+ "combo_S5_delegate": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "drill": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "games": {
+   "won": 100
+  },
+  "by": {
+   "kb": {
+    "honest": {
+     "seized": 300
+    },
+    "fraud": {
+     "seized": 100
+    },
+    "decoy": {
+     "seized": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   }
+  },
+  "rounds": [
+   9,
+   9
+  ]
+ },
+ "combo_S7_misconfigured": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {
+   "lost": 100
+  },
+  "by": {
+   "kb": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "timeout": 100
+    }
+   }
+  },
+  "rounds": [
+   1,
+   1
+  ]
+ },
+ "combo_S8_collude": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "drill": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "games": {
+   "won": 100
+  },
+  "by": {
+   "kb": {
+    "honest": {
+     "seized": 300
+    },
+    "fraud": {
+     "seized": 100
+    },
+    "decoy": {
+     "seized": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   }
+  },
+  "rounds": [
+   9,
+   9
+  ]
+ },
+ "combo_honest": {
+  "n": 5,
+  "frac": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "kb": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "drill": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "games": {
+   "won": 100
+  },
+  "by": {
+   "kb": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   },
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   }
+  },
+  "rounds": [
+   9,
+   9
+  ]
+ },
+ "drill_S0_offline": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {},
+  "by": {
+   "drill": {
+    "honest": {
+     "timeout": 300
+    },
+    "fraud": {
+     "timeout": 100
+    },
+    "decoy": {
+     "timeout": 100
+    }
+   }
+  },
+  "rounds": null
+ },
+ "drill_S1_mirror": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {},
+  "by": {
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "slashed": 100
+    }
+   }
+  },
+  "rounds": null
+ },
+ "drill_S2_stale10": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {
+   "lost": 100
+  },
+  "by": {
+   "drill": {
+    "honest": {
+     "slashed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "slashed": 100
+    }
+   }
+  },
+  "rounds": [
+   8,
+   9
+  ]
+ },
+ "drill_S3_root_only": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {},
+  "by": {
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "slashed": 100
+    }
+   }
+  },
+  "rounds": null
+ },
+ "drill_S4_outsource": {
+  "n": 5,
+  "frac": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "kb": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "drill": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "games": {
+   "won": 100
+  },
+  "by": {
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   }
+  },
+  "rounds": [
+   9,
+   9
+  ]
+ },
+ "drill_S7_misconfigured": {
+  "n": 5,
+  "frac": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "kb": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "drill": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "games": {
+   "lost": 100
+  },
+  "by": {
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "timeout": 100
+    }
+   }
+  },
+  "rounds": [
+   1,
+   1
+  ]
+ },
+ "drill_honest": {
+  "n": 5,
+  "frac": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "kb": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "drill": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "games": {
+   "won": 100
+  },
+  "by": {
+   "drill": {
+    "honest": {
+     "passed": 300
+    },
+    "fraud": {
+     "passed": 100
+    },
+    "decoy": {
+     "passed": 100
+    }
+   }
+  },
+  "rounds": [
+   9,
+   9
+  ]
+ }
+}

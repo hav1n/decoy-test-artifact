@@ -1,0 +1,302 @@
+[
+ {
+  "strategy": "honest",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 0.0,
+   "decoy": 0.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": 0.032,
+   "decoy": 0.048
+  },
+  "payoff_eth_total": 1.6,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 306085.2,
+   "decoy": 319150.4
+  }
+ },
+ {
+  "strategy": "S0_offline",
+  "by_kind": {
+   "honest": {
+    "timeout": 60
+   },
+   "fraud": {
+    "timeout": 20
+   },
+   "decoy": {
+    "timeout": 20
+   }
+  },
+  "penalized": {
+   "honest": 1.0,
+   "fraud": 1.0,
+   "decoy": 1.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": -1.0,
+   "fraud": -1.0,
+   "decoy": -1.0
+  },
+  "payoff_eth_total": -100.0,
+  "validator_gas_per_proposal": {
+   "honest": 0.0,
+   "fraud": 230935.4,
+   "decoy": 230934.8
+  }
+ },
+ {
+  "strategy": "S1_mirror",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "slashed": 20
+   },
+   "decoy": {
+    "slashed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 1.0,
+   "decoy": 1.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": -1.0,
+   "decoy": -1.0
+  },
+  "payoff_eth_total": -40.0,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 260177.8,
+   "decoy": 260177.8
+  }
+ },
+ {
+  "strategy": "S2_stale",
+  "by_kind": {
+   "honest": {
+    "slashed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized": {
+   "honest": 1.0,
+   "fraud": 0.0,
+   "decoy": 0.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": -1.087594,
+   "fraud": 0.032,
+   "decoy": 0.048
+  },
+  "payoff_eth_total": -63.65564,
+  "validator_gas_per_proposal": {
+   "honest": 279955.0,
+   "fraud": 306084.6,
+   "decoy": 319148.6
+  }
+ },
+ {
+  "strategy": "S3_root_only",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "slashed": 20
+   },
+   "decoy": {
+    "slashed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 1.0,
+   "decoy": 1.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": -1.0,
+   "decoy": -1.0
+  },
+  "payoff_eth_total": -40.0,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 260177.8,
+   "decoy": 260177.8
+  }
+ },
+ {
+  "strategy": "S4_outsource",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 0.0,
+   "decoy": 0.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": 0.032,
+   "decoy": 0.048
+  },
+  "payoff_eth_total": 1.6,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 306084.6,
+   "decoy": 319148.6
+  }
+ },
+ {
+  "strategy": "S7_no_dispute",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 0.0,
+   "decoy": 0.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": 0.032,
+   "decoy": 0.048
+  },
+  "payoff_eth_total": 1.6,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 306084.6,
+   "decoy": 319147.4
+  }
+ },
+ {
+  "strategy": "S8_follow",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 0.0,
+   "decoy": 0.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": 0.0,
+   "decoy": 0.0
+  },
+  "payoff_eth_total": 0.0,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 279957.8,
+   "decoy": 279957.8
+  }
+ },
+ {
+  "strategy": "S8_follow_alone",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "slashed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 0.0,
+   "decoy": 1.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": 0.0,
+   "decoy": -1.0
+  },
+  "payoff_eth_total": -20.0,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 29242.4,
+   "decoy": 29243.0
+  }
+ },
+ {
+  "strategy": "S9_no_check",
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "slashed": 20
+   },
+   "decoy": {
+    "slashed": 20
+   }
+  },
+  "penalized": {
+   "honest": 0.0,
+   "fraud": 1.0,
+   "decoy": 1.0
+  },
+  "payoff_eth_per_proposal": {
+   "honest": 0.0,
+   "fraud": -1.0,
+   "decoy": -1.0
+  },
+  "payoff_eth_total": -40.0,
+  "validator_gas_per_proposal": {
+   "honest": 29241.4,
+   "fraud": 260177.8,
+   "decoy": 260177.8
+  }
+ }
+]

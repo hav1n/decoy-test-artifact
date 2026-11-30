@@ -1,0 +1,1633 @@
+{
+ "rat|honest": {
+  "mechanism": "rat",
+  "strategy": "honest",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 278044,
+    "min": 277879,
+    "max": 292203
+   },
+   "respond": {
+    "n": 100,
+    "mean": 74301,
+    "min": 74279,
+    "max": 74303
+   },
+   "settle": {
+    "n": 100,
+    "mean": 36195,
+    "min": 36173,
+    "max": 36197
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "rat|S0_offline": {
+  "mechanism": "rat",
+  "strategy": "S0_offline",
+  "trials": 100,
+  "outcomes": {
+   "timeout": 100
+  },
+  "by_kind": {
+   "honest": {
+    "timeout": 80
+   },
+   "fraud": {
+    "timeout": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 277996,
+    "min": 273103,
+    "max": 292203
+   },
+   "settle_timeout": {
+    "n": 100,
+    "mean": 55937,
+    "min": 55915,
+    "max": 55939
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "rat|S1_mirror": {
+  "mechanism": "rat",
+  "strategy": "S1_mirror",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 278044,
+    "min": 277879,
+    "max": 292203
+   },
+   "respond": {
+    "n": 100,
+    "mean": 74301,
+    "min": 74279,
+    "max": 74303
+   },
+   "settle": {
+    "n": 100,
+    "mean": 36195,
+    "min": 36173,
+    "max": 36197
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "rat|S2_stale10": {
+  "mechanism": "rat",
+  "strategy": "S2_stale10",
+  "trials": 100,
+  "outcomes": {
+   "slashed": 46,
+   "passed": 54
+  },
+  "by_kind": {
+   "honest": {
+    "slashed": 46,
+    "passed": 34
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.46,
+  "raw_penalized_frac": 0.46,
+  "mean_stake_delta_eth": -0.23,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 278044,
+    "min": 277891,
+    "max": 292203
+   },
+   "respond": {
+    "n": 100,
+    "mean": 74302,
+    "min": 74267,
+    "max": 74315
+   },
+   "dispute_noninclusion": {
+    "n": 39,
+    "mean": 121425,
+    "min": 118004,
+    "max": 126888
+   },
+   "settle": {
+    "n": 100,
+    "mean": 36103,
+    "min": 35985,
+    "max": 36197
+   },
+   "dispute_closer": {
+    "n": 7,
+    "mean": 119833,
+    "min": 119796,
+    "max": 119844
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25d0"
+ },
+ "rat|S3_root_only": {
+  "mechanism": "rat",
+  "strategy": "S3_root_only",
+  "trials": 100,
+  "outcomes": {
+   "timeout": 100
+  },
+  "by_kind": {
+   "honest": {
+    "timeout": 80
+   },
+   "fraud": {
+    "timeout": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 277996,
+    "min": 273103,
+    "max": 292203
+   },
+   "settle_timeout": {
+    "n": 100,
+    "mean": 55937,
+    "min": 55915,
+    "max": 55939
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "rat|S4_outsource": {
+  "mechanism": "rat",
+  "strategy": "S4_outsource",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 278044,
+    "min": 277879,
+    "max": 292203
+   },
+   "respond": {
+    "n": 100,
+    "mean": 74301,
+    "min": 74279,
+    "max": 74303
+   },
+   "settle": {
+    "n": 100,
+    "mean": 36195,
+    "min": 36173,
+    "max": 36197
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "rat|S5_delegate": {
+  "mechanism": "rat",
+  "strategy": "S5_delegate",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 278044,
+    "min": 277879,
+    "max": 292203
+   },
+   "respond": {
+    "n": 100,
+    "mean": 74301,
+    "min": 74279,
+    "max": 74303
+   },
+   "settle": {
+    "n": 100,
+    "mean": 36195,
+    "min": 36173,
+    "max": 36197
+   }
+  },
+  "exposed_frac": 0.0,
+  "note": "no key binding: identical to S4",
+  "cell": "\u25cb"
+ },
+ "rat|S7_misconfigured": {
+  "mechanism": "rat",
+  "strategy": "S7_misconfigured",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 278044,
+    "min": 277879,
+    "max": 292203
+   },
+   "respond": {
+    "n": 100,
+    "mean": 74301,
+    "min": 74279,
+    "max": 74303
+   },
+   "settle": {
+    "n": 100,
+    "mean": 36195,
+    "min": 36173,
+    "max": 36197
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "rat|S8_collude": {
+  "mechanism": "rat",
+  "strategy": "S8_collude",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 278044,
+    "min": 277879,
+    "max": 292203
+   },
+   "respond": {
+    "n": 100,
+    "mean": 74301,
+    "min": 74279,
+    "max": 74303
+   },
+   "settle": {
+    "n": 100,
+    "mean": 36195,
+    "min": 36173,
+    "max": 36197
+   }
+  },
+  "exposed_frac": 0.0,
+  "note": "no key binding: identical to S4",
+  "cell": "\u25cb"
+ },
+ "kbrat|honest": {
+  "mechanism": "kbrat",
+  "strategy": "honest",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274158,
+    "min": 273993,
+    "max": 288317
+   },
+   "commit_answer": {
+    "n": 100,
+    "mean": 75722,
+    "min": 75701,
+    "max": 75725
+   },
+   "reveal": {
+    "n": 100,
+    "mean": 115498,
+    "min": 115470,
+    "max": 115506
+   },
+   "settle": {
+    "n": 100,
+    "mean": 38410,
+    "min": 38388,
+    "max": 38412
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "kbrat|S0_offline": {
+  "mechanism": "kbrat",
+  "strategy": "S0_offline",
+  "trials": 100,
+  "outcomes": {
+   "timeout": 100
+  },
+  "by_kind": {
+   "honest": {
+    "timeout": 80
+   },
+   "fraud": {
+    "timeout": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274110,
+    "min": 269217,
+    "max": 288317
+   },
+   "settle_timeout": {
+    "n": 100,
+    "mean": 64794,
+    "min": 64772,
+    "max": 64796
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "kbrat|S1_mirror": {
+  "mechanism": "kbrat",
+  "strategy": "S1_mirror",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274158,
+    "min": 273993,
+    "max": 288317
+   },
+   "commit_answer": {
+    "n": 100,
+    "mean": 75722,
+    "min": 75701,
+    "max": 75725
+   },
+   "reveal": {
+    "n": 100,
+    "mean": 115498,
+    "min": 115470,
+    "max": 115506
+   },
+   "settle": {
+    "n": 100,
+    "mean": 38410,
+    "min": 38388,
+    "max": 38412
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "kbrat|S2_stale10": {
+  "mechanism": "kbrat",
+  "strategy": "S2_stale10",
+  "trials": 100,
+  "outcomes": {
+   "passed": 53,
+   "slashed": 47
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 33,
+    "slashed": 47
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.47,
+  "raw_penalized_frac": 0.47,
+  "mean_stake_delta_eth": -0.235,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274158,
+    "min": 274005,
+    "max": 288317
+   },
+   "commit_answer": {
+    "n": 100,
+    "mean": 75721,
+    "min": 75701,
+    "max": 75725
+   },
+   "reveal": {
+    "n": 100,
+    "mean": 115497,
+    "min": 115470,
+    "max": 115506
+   },
+   "settle": {
+    "n": 100,
+    "mean": 38308,
+    "min": 38183,
+    "max": 38412
+   },
+   "dispute_noninclusion": {
+    "n": 34,
+    "mean": 127065,
+    "min": 126996,
+    "max": 127116
+   },
+   "dispute_closer": {
+    "n": 13,
+    "mean": 120071,
+    "min": 120024,
+    "max": 120103
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25d0"
+ },
+ "kbrat|S3_root_only": {
+  "mechanism": "kbrat",
+  "strategy": "S3_root_only",
+  "trials": 100,
+  "outcomes": {
+   "timeout": 100
+  },
+  "by_kind": {
+   "honest": {
+    "timeout": 80
+   },
+   "fraud": {
+    "timeout": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274110,
+    "min": 269217,
+    "max": 288317
+   },
+   "settle_timeout": {
+    "n": 100,
+    "mean": 64794,
+    "min": 64772,
+    "max": 64796
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "kbrat|S4_outsource": {
+  "mechanism": "kbrat",
+  "strategy": "S4_outsource",
+  "trials": 100,
+  "outcomes": {
+   "seized": 100
+  },
+  "by_kind": {
+   "honest": {
+    "seized": 80
+   },
+   "fraud": {
+    "seized": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274110,
+    "min": 269217,
+    "max": 288317
+   },
+   "claim": {
+    "n": 100,
+    "mean": 93297,
+    "min": 93277,
+    "max": 93301
+   },
+   "commit_answer": {
+    "n": 100,
+    "mean": 75722,
+    "min": 75701,
+    "max": 75725
+   },
+   "reveal": {
+    "n": 100,
+    "mean": 115669,
+    "min": 115470,
+    "max": 132606
+   },
+   "seize": {
+    "n": 100,
+    "mean": 117652,
+    "min": 112902,
+    "max": 117702
+   },
+   "settle": {
+    "n": 100,
+    "mean": 38319,
+    "min": 38297,
+    "max": 38321
+   }
+  },
+  "exposed_frac": 1.0,
+  "cell": "\u25cf"
+ },
+ "kbrat|S5_delegate": {
+  "mechanism": "kbrat",
+  "strategy": "S5_delegate",
+  "trials": 100,
+  "outcomes": {
+   "seized": 100
+  },
+  "by_kind": {
+   "honest": {
+    "seized": 80
+   },
+   "fraud": {
+    "seized": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274110,
+    "min": 269217,
+    "max": 288317
+   },
+   "claim": {
+    "n": 100,
+    "mean": 93297,
+    "min": 93277,
+    "max": 93301
+   },
+   "commit_answer": {
+    "n": 100,
+    "mean": 75722,
+    "min": 75701,
+    "max": 75725
+   },
+   "reveal": {
+    "n": 100,
+    "mean": 115669,
+    "min": 115470,
+    "max": 132606
+   },
+   "seize": {
+    "n": 100,
+    "mean": 117652,
+    "min": 112902,
+    "max": 117702
+   },
+   "settle": {
+    "n": 100,
+    "mean": 38319,
+    "min": 38297,
+    "max": 38321
+   }
+  },
+  "exposed_frac": 1.0,
+  "cell": "\u25cf"
+ },
+ "kbrat|S7_misconfigured": {
+  "mechanism": "kbrat",
+  "strategy": "S7_misconfigured",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 80
+   },
+   "fraud": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274158,
+    "min": 273993,
+    "max": 288317
+   },
+   "commit_answer": {
+    "n": 100,
+    "mean": 75722,
+    "min": 75701,
+    "max": 75725
+   },
+   "reveal": {
+    "n": 100,
+    "mean": 115498,
+    "min": 115470,
+    "max": 115506
+   },
+   "settle": {
+    "n": 100,
+    "mean": 38410,
+    "min": 38388,
+    "max": 38412
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "kbrat|S8_collude": {
+  "mechanism": "kbrat",
+  "strategy": "S8_collude",
+  "trials": 100,
+  "outcomes": {
+   "seized": 100
+  },
+  "by_kind": {
+   "honest": {
+    "seized": 80
+   },
+   "fraud": {
+    "seized": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 274110,
+    "min": 269217,
+    "max": 288317
+   },
+   "claim": {
+    "n": 100,
+    "mean": 93297,
+    "min": 93277,
+    "max": 93301
+   },
+   "commit_answer": {
+    "n": 100,
+    "mean": 75722,
+    "min": 75701,
+    "max": 75725
+   },
+   "reveal": {
+    "n": 100,
+    "mean": 115669,
+    "min": 115470,
+    "max": 132606
+   },
+   "seize": {
+    "n": 100,
+    "mean": 117652,
+    "min": 112902,
+    "max": 117702
+   },
+   "settle": {
+    "n": 100,
+    "mean": 38319,
+    "min": 38297,
+    "max": 38321
+   }
+  },
+  "exposed_frac": 1.0,
+  "cell": "\u25cf"
+ },
+ "decoy|honest": {
+  "mechanism": "decoy",
+  "strategy": "honest",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273162,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 42582,
+    "min": 34589,
+    "max": 54549
+   },
+   "settle": {
+    "n": 100,
+    "mean": 72084,
+    "min": 63627,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "decoy|S0_offline": {
+  "mechanism": "decoy",
+  "strategy": "S0_offline",
+  "trials": 100,
+  "outcomes": {
+   "timeout": 100
+  },
+  "by_kind": {
+   "honest": {
+    "timeout": 60
+   },
+   "fraud": {
+    "timeout": 20
+   },
+   "decoy": {
+    "timeout": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 1.0,
+  "mean_stake_delta_eth": -1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273279,
+    "min": 268386,
+    "max": 287486
+   },
+   "settle": {
+    "n": 100,
+    "mean": 52778,
+    "min": 39088,
+    "max": 56200
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "decoy|S1_mirror": {
+  "mechanism": "decoy",
+  "strategy": "S1_mirror",
+  "trials": 100,
+  "outcomes": {
+   "passed": 80,
+   "slashed": 20
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "slashed": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 0.2,
+  "mean_stake_delta_eth": -0.2,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273162,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 34611,
+    "min": 34589,
+    "max": 34613
+   },
+   "settle": {
+    "n": 100,
+    "mean": 67167,
+    "min": 39040,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   },
+   "dispute_decoy": {
+    "n": 20,
+    "mean": 71417,
+    "min": 71406,
+    "max": 71418
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "decoy|S2_stale10": {
+  "mechanism": "decoy",
+  "strategy": "S2_stale10",
+  "trials": 100,
+  "outcomes": {
+   "slashed": 80,
+   "passed": 20
+  },
+  "by_kind": {
+   "honest": {
+    "slashed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "slashed": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 0.8,
+  "mean_stake_delta_eth": -0.8,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273174,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 44380,
+    "min": 34613,
+    "max": 54537
+   },
+   "dispute_false_alarm": {
+    "n": 60,
+    "mean": 139526,
+    "min": 92825,
+    "max": 185043
+   },
+   "settle": {
+    "n": 100,
+    "mean": 46079,
+    "min": 39028,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145094,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135433,
+    "min": 135421,
+    "max": 135445
+   },
+   "dispute_decoy": {
+    "n": 20,
+    "mean": 77805,
+    "min": 77794,
+    "max": 77806
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "decoy|S3_root_only": {
+  "mechanism": "decoy",
+  "strategy": "S3_root_only",
+  "trials": 100,
+  "outcomes": {
+   "passed": 80,
+   "slashed": 20
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "slashed": 20
+   }
+  },
+  "penalized_frac": 1.0,
+  "raw_penalized_frac": 0.2,
+  "mean_stake_delta_eth": -0.2,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273162,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 34611,
+    "min": 34589,
+    "max": 34613
+   },
+   "settle": {
+    "n": 100,
+    "mean": 67167,
+    "min": 39040,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   },
+   "dispute_decoy": {
+    "n": 20,
+    "mean": 71417,
+    "min": 71406,
+    "max": 71418
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cf"
+ },
+ "decoy|S4_outsource": {
+  "mechanism": "decoy",
+  "strategy": "S4_outsource",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273162,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 42582,
+    "min": 34589,
+    "max": 54549
+   },
+   "settle": {
+    "n": 100,
+    "mean": 72084,
+    "min": 63627,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "decoy|S5_delegate": {
+  "mechanism": "decoy",
+  "strategy": "S5_delegate",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273162,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 42582,
+    "min": 34589,
+    "max": 54549
+   },
+   "settle": {
+    "n": 100,
+    "mean": 72084,
+    "min": 63627,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   }
+  },
+  "exposed_frac": 0.0,
+  "note": "no key binding: identical to S4",
+  "cell": "\u25cb"
+ },
+ "decoy|S7_misconfigured": {
+  "mechanism": "decoy",
+  "strategy": "S7_misconfigured",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273162,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 42582,
+    "min": 34589,
+    "max": 54549
+   },
+   "settle": {
+    "n": 100,
+    "mean": 72084,
+    "min": 63627,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   }
+  },
+  "exposed_frac": 0.0,
+  "cell": "\u25cb"
+ },
+ "decoy|S8_collude": {
+  "mechanism": "decoy",
+  "strategy": "S8_collude",
+  "trials": 100,
+  "outcomes": {
+   "passed": 100
+  },
+  "by_kind": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "passed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "penalized_frac": 0.0,
+  "raw_penalized_frac": 0.0,
+  "mean_stake_delta_eth": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 273327,
+    "min": 273162,
+    "max": 287486
+   },
+   "verdict": {
+    "n": 100,
+    "mean": 42582,
+    "min": 34589,
+    "max": 54549
+   },
+   "settle": {
+    "n": 100,
+    "mean": 72084,
+    "min": 63627,
+    "max": 74198
+   },
+   "precommit": {
+    "n": 20,
+    "mean": 145959,
+    "min": 145082,
+    "max": 162206
+   },
+   "reveal": {
+    "n": 20,
+    "mean": 135434,
+    "min": 135409,
+    "max": 135445
+   }
+  },
+  "exposed_frac": 0.0,
+  "note": "no key binding: identical to S4",
+  "cell": "\u25cb"
+ },
+ "pod|honest": {
+  "mechanism": "pod",
+  "strategy": "honest",
+  "trials": 100,
+  "evaluated": 100,
+  "wins": 32,
+  "rewarded": 21,
+  "slashed": 0,
+  "fraud_wins": 6,
+  "fraud_slashed": 0,
+  "penalized_frac": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 192,
+    "mean": 116388,
+    "min": 74385,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 102936,
+    "min": 36116,
+    "max": 124883
+   }
+  },
+  "cell": "\u25cb"
+ },
+ "pod|S0_offline": {
+  "mechanism": "pod",
+  "strategy": "S0_offline",
+  "trials": 100,
+  "evaluated": 0,
+  "wins": 0,
+  "rewarded": 0,
+  "slashed": 0,
+  "fraud_wins": 0,
+  "fraud_slashed": 0,
+  "penalized_frac": 1.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 160,
+    "mean": 123158,
+    "min": 74397,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 100786,
+    "min": 36116,
+    "max": 124883
+   }
+  },
+  "cell": "\u25cf"
+ },
+ "pod|S1_mirror": {
+  "mechanism": "pod",
+  "strategy": "S1_mirror",
+  "trials": 100,
+  "evaluated": 100,
+  "wins": 33,
+  "rewarded": 15,
+  "slashed": 4,
+  "fraud_wins": 4,
+  "fraud_slashed": 4,
+  "penalized_frac": 0.12121212121212122,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 193,
+    "mean": 115722,
+    "min": 74397,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 99350,
+    "min": 36047,
+    "max": 124883
+   },
+   "challenge": {
+    "n": 4,
+    "mean": 127481,
+    "min": 127472,
+    "max": 127484
+   }
+  },
+  "cell": "\u25d0"
+ },
+ "pod|S2_stale10": {
+  "mechanism": "pod",
+  "strategy": "S2_stale10",
+  "trials": 100,
+  "evaluated": 100,
+  "wins": 40,
+  "rewarded": 0,
+  "slashed": 21,
+  "fraud_wins": 5,
+  "fraud_slashed": 5,
+  "penalized_frac": 0.525,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 183,
+    "mean": 117507,
+    "min": 74397,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 86440,
+    "min": 36047,
+    "max": 124883
+   },
+   "challenge": {
+    "n": 21,
+    "mean": 126046,
+    "min": 102148,
+    "max": 127484
+   }
+  },
+  "cell": "\u25d0"
+ },
+ "pod|S3_root_only": {
+  "mechanism": "pod",
+  "strategy": "S3_root_only",
+  "trials": 100,
+  "evaluated": 100,
+  "wins": 33,
+  "rewarded": 15,
+  "slashed": 4,
+  "fraud_wins": 4,
+  "fraud_slashed": 4,
+  "penalized_frac": 0.12121212121212122,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 193,
+    "mean": 115722,
+    "min": 74397,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 99350,
+    "min": 36047,
+    "max": 124883
+   },
+   "challenge": {
+    "n": 4,
+    "mean": 127481,
+    "min": 127472,
+    "max": 127484
+   }
+  },
+  "cell": "\u25d0"
+ },
+ "pod|S4_outsource": {
+  "mechanism": "pod",
+  "strategy": "S4_outsource",
+  "trials": 100,
+  "evaluated": 100,
+  "wins": 32,
+  "rewarded": 21,
+  "slashed": 0,
+  "fraud_wins": 6,
+  "fraud_slashed": 0,
+  "penalized_frac": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 192,
+    "mean": 116388,
+    "min": 74385,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 102936,
+    "min": 36116,
+    "max": 124883
+   }
+  },
+  "cell": "\u25cb"
+ },
+ "pod|S6_sybil": {
+  "mechanism": "pod",
+  "strategy": "S6_sybil",
+  "trials": 100,
+  "evaluated": 100,
+  "wins": 32,
+  "rewarded": 21,
+  "slashed": 0,
+  "fraud_wins": 6,
+  "fraud_slashed": 0,
+  "penalized_frac": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 192,
+    "mean": 116388,
+    "min": 74385,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 102936,
+    "min": 36116,
+    "max": 124883
+   }
+  },
+  "cell": "\u25cb"
+ },
+ "pod|S7_misconfigured": {
+  "mechanism": "pod",
+  "strategy": "S7_misconfigured",
+  "trials": 100,
+  "evaluated": 100,
+  "wins": 32,
+  "rewarded": 21,
+  "slashed": 0,
+  "fraud_wins": 6,
+  "fraud_slashed": 0,
+  "penalized_frac": 0.0,
+  "gas": {
+   "commit": {
+    "n": 100,
+    "mean": 148826,
+    "min": 146056,
+    "max": 148856
+   },
+   "claim": {
+    "n": 192,
+    "mean": 116388,
+    "min": 74385,
+    "max": 161078
+   },
+   "settle": {
+    "n": 100,
+    "mean": 102936,
+    "min": 36116,
+    "max": 124883
+   }
+  },
+  "cell": "\u25cb"
+ }
+}

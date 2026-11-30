@@ -1,0 +1,384 @@
+{
+ "constants": {
+  "eth_usd": 3691.0,
+  "gwei": 1.855,
+  "usd_per_gas": 6.846805000000001e-06,
+  "proposals_per_month": 720
+ },
+ "gas": {
+  "proposal_not_sampled_added": 22533,
+  "proposal_sampled_added": 133642,
+  "collect_added": 14942,
+  "validator_valid": 91928,
+  "validator_flag": 31152,
+  "decoy_flagged": 185457,
+  "decoy_missed": 218109,
+  "real_proposal": 486224
+ },
+ "formula_vs_simulation": [
+  {
+   "q": 1.0,
+   "D": 4.0,
+   "B": 3691.0,
+   "R": 0.0,
+   "verify_formula": -545.403059150624,
+   "attest blindly_formula": -1521.8031796543921,
+   "flag blindly_formula": -265797.38136847236,
+   "verify_sim": -545.4077859930856,
+   "attest blindly_sim": -1546.7600979640613,
+   "flag blindly_sim": -265384.8434682356
+  },
+  {
+   "q": 0.02,
+   "D": 4.0,
+   "B": 3691.0,
+   "R": 0.0,
+   "verify_formula": -500.9916715174016,
+   "attest blindly_formula": -1477.3917920211697,
+   "flag blindly_formula": -5316.031237703837,
+   "verify_sim": -500.99451012058825,
+   "attest blindly_sim": -1502.2952102181796,
+   "flag blindly_sim": -5309.572539768612
+  },
+  {
+   "q": 0.05,
+   "D": 10.0,
+   "B": 738.2,
+   "R": 400.0,
+   "verify_formula": -102.47917879350399,
+   "attest blindly_formula": -740.6794800529241,
+   "flag blindly_formula": -2259.998094259592,
+   "verify_sim": -104.27979251371737,
+   "attest blindly_sim": -734.0120429649598,
+   "flag blindly_sim": -2271.122207672772
+  }
+ ],
+ "bond_min_examples": {
+  "N=5, D=2": 0.33866160931996747,
+  "N=5, D=5": 0.135464643727987,
+  "N=5, D=10": 0.0677323218639935,
+  "N=5, D=20": 0.03386616093199675,
+  "N=10, D=2": 0.6773232186399349,
+  "N=10, D=5": 0.270929287455974,
+  "N=10, D=10": 0.135464643727987,
+  "N=10, D=20": 0.0677323218639935,
+  "N=30, D=2": 2.031969655919805,
+  "N=30, D=5": 0.812787862367922,
+  "N=30, D=10": 0.406393931183961,
+  "N=30, D=20": 0.2031969655919805
+ },
+ "scenarios": {
+  "A. failure found within 3 months, validators not paid": {
+   "qr": 0.01,
+   "draw_rate": 0.014789219073946095,
+   "D": 3.5,
+   "B_usd": 2857.1428571428573,
+   "B_eth": 0.7740836784456401,
+   "R_usd": 0.0,
+   "R_eth": 0.0,
+   "delta": 0.3271028037383178,
+   "delta_best": 0.5,
+   "skip_price_usd": 934.5794392523367,
+   "sampled_roots_per_validator": 1.0699999999999998,
+   "open_tests_mean": 0.08399999999999999,
+   "stake_mean": 0.06502302898943375,
+   "stake_p99": 0.7740836784456401,
+   "proposer_gas_usd": 194.6620901406615,
+   "validators_gas_usd": 5.278295091048,
+   "gas_total_usd": 199.9403852317095,
+   "transfers_usd": 0.0,
+   "proposer_outlay_usd": 194.6620901406615,
+   "tests_per_validator_month": 0.35,
+   "mean_delay_months": 2.857142857142857,
+   "unavailable": 0.22222222222222227,
+   "all_failed_prob": 2.936803318571466e-07,
+   "payoffs": {
+    "verify": -500.52782950910483,
+    "attest blindly": -1000.5279349499019,
+    "flag blindly": -2057.670469745179,
+    "silent": -3057.142857142857
+   }
+  },
+  "B. failure found within 1 month, validators not paid": {
+   "qr": 0.028,
+   "draw_rate": 0.04131506849315068,
+   "D": 10.0,
+   "B_usd": 1000.0,
+   "B_eth": 0.270929287455974,
+   "R_usd": 0.0,
+   "R_eth": 0.0,
+   "delta": 0.33156498673740054,
+   "delta_best": 0.5,
+   "skip_price_usd": 331.56498673740055,
+   "sampled_roots_per_validator": 3.016,
+   "open_tests_mean": 0.2352,
+   "stake_mean": 0.06372256840964508,
+   "stake_p99": 0.541858574911948,
+   "proposer_gas_usd": 212.7749234588292,
+   "validators_gas_usd": 14.821884588806402,
+   "gas_total_usd": 227.59680804763562,
+   "transfers_usd": 0.0,
+   "proposer_outlay_usd": 212.7749234588292,
+   "tests_per_validator_month": 1.0,
+   "mean_delay_months": 1.0,
+   "unavailable": 0.09090909090909091,
+   "all_failed_prob": 3.855432894295319e-11,
+   "payoffs": {
+    "verify": -501.4821884588806,
+    "attest blindly": -1001.4824897183007,
+    "flag blindly": -2017.4815811198898,
+    "silent": -3016.0
+   }
+  },
+  "C. as A, the reward pays for validation": {
+   "qr": 0.02,
+   "draw_rate": 0.024740843123704212,
+   "D": 3.5,
+   "B_usd": 1428.5714285714287,
+   "B_eth": 0.38704183922282004,
+   "R_usd": 1428.5714285714287,
+   "R_eth": 0.38704183922282004,
+   "delta": 0.19553072625698326,
+   "delta_best": 0.3333333333333333,
+   "skip_price_usd": 558.6592178770951,
+   "sampled_roots_per_validator": 1.7899999999999998,
+   "open_tests_mean": 0.16799999999999998,
+   "stake_mean": 0.06502302898943375,
+   "stake_p99": 0.7740836784456401,
+   "proposer_gas_usd": 200.13943006922554,
+   "validators_gas_usd": 9.810069339336,
+   "gas_total_usd": 209.94949940856154,
+   "transfers_usd": 5000.0,
+   "proposer_outlay_usd": 5200.139430069225,
+   "tests_per_validator_month": 0.35,
+   "mean_delay_months": 2.857142857142857,
+   "unavailable": 0.22222222222222227,
+   "all_failed_prob": 2.936803318571466e-07,
+   "payoffs": {
+    "verify": -0.9810069339335428,
+    "attest blindly": -500.98111237473057,
+    "flag blindly": -1558.123430263226,
+    "silent": -2557.1428571428573
+   }
+  },
+  "D. as B, every real proposal sampled": {
+   "qr": 1.0,
+   "draw_rate": 1.0,
+   "D": 10.0,
+   "B_usd": 1000.0,
+   "B_eth": 0.270929287455974,
+   "R_usd": 0.0,
+   "R_eth": 0.0,
+   "delta": 0.0136986301369863,
+   "delta_best": 0.5,
+   "skip_price_usd": 13.698630136986301,
+   "sampled_roots_per_validator": 73.0,
+   "open_tests_mean": 8.4,
+   "stake_mean": 2.2758060146301817,
+   "stake_p99": 4.334868599295584,
+   "proposer_gas_usd": 745.17236451525,
+   "validators_gas_usd": 455.31034152240005,
+   "gas_total_usd": 1200.4827060376501,
+   "transfers_usd": 0.0,
+   "proposer_outlay_usd": 745.17236451525,
+   "tests_per_validator_month": 1.0,
+   "mean_delay_months": 1.0,
+   "unavailable": 0.09090909090909091,
+   "all_failed_prob": 3.855432894295319e-11,
+   "payoffs": {
+    "verify": -545.5310341522401,
+    "attest blindly": -1045.53133541166,
+    "flag blindly": -72045.50934347401,
+    "silent": -73000.0
+   }
+  },
+  "E. as A with 30 validators": {
+   "qr": 0.028,
+   "draw_rate": 0.04131506849315068,
+   "D": 10.0,
+   "B_usd": 3000.0,
+   "B_eth": 0.812787862367922,
+   "R_usd": 0.0,
+   "R_eth": 0.0,
+   "delta": 0.33156498673740054,
+   "delta_best": 0.5,
+   "skip_price_usd": 994.6949602122016,
+   "sampled_roots_per_validator": 1.0053333333333334,
+   "open_tests_mean": 0.07840000000000001,
+   "stake_mean": 0.06372256840964509,
+   "stake_p99": 0.812787862367922,
+   "proposer_gas_usd": 212.7749234588292,
+   "validators_gas_usd": 14.821884588806402,
+   "gas_total_usd": 227.59680804763562,
+   "transfers_usd": 0.0,
+   "proposer_outlay_usd": 212.7749234588292,
+   "tests_per_validator_month": 0.3333333333333333,
+   "mean_delay_months": 3.0,
+   "unavailable": 0.23076923076923078,
+   "all_failed_prob": 7.85845322276262e-20,
+   "payoffs": {
+    "verify": -500.49406281962683,
+    "attest blindly": -1000.4941632394335,
+    "flag blindly": -2016.4938603732967,
+    "silent": -3016.0000000000005
+   }
+  }
+ },
+ "per_root": {
+  "delta=1/3, B=1 ETH, R=0, cv=5": {
+   "check every root": {
+    "simulated": -5.0,
+    "formula": -5.0
+   },
+   "always valid": {
+    "simulated": -1230.91159,
+    "formula": -1230.3333333333333
+   },
+   "always invalid": {
+    "simulated": -2460.2083675,
+    "formula": -2460.666666666667
+   },
+   "guess at the decoy share": {
+    "simulated": -1635.96193,
+    "formula": -1640.4444444444446
+   },
+   "coin flip": {
+    "simulated": -1848.1667475,
+    "formula": -1845.5
+   },
+   "check half, else valid": {
+    "simulated": -623.151755,
+    "formula": -617.6666666666666
+   },
+   "check 90%, else valid": {
+    "simulated": -129.33556,
+    "formula": -127.5333333333333
+   },
+   "check half, else guess": {
+    "simulated": -820.1024375,
+    "formula": -822.7222222222223
+   }
+  },
+  "delta=0.2, B=0.5 ETH, R=0.2 ETH, cv=5": {
+   "check every root": {
+    "simulated": 142.46652300018292,
+    "formula": 142.64000000000001
+   },
+   "always valid": {
+    "simulated": -368.4817575,
+    "formula": -369.1
+   },
+   "always invalid": {
+    "simulated": -1329.3090362516796,
+    "formula": -1328.76
+   },
+   "guess at the decoy share": {
+    "simulated": -560.7957760001382,
+    "formula": -561.032
+   },
+   "coin flip": {
+    "simulated": -850.2015495006299,
+    "formula": -848.9300000000001
+   },
+   "check half, else valid": {
+    "simulated": -116.4595797499562,
+    "formula": -113.23
+   },
+   "check 90%, else valid": {
+    "simulated": 91.49420174995812,
+    "formula": 91.46600000000001
+   },
+   "check half, else guess": {
+    "simulated": -208.30811449981098,
+    "formula": -209.19600000000003
+   }
+  }
+ },
+ "skip_price_curve": {
+  "0.05": 184.55,
+  "0.10": 369.1,
+  "0.15": 553.65,
+  "0.20": 738.2,
+  "0.25": 922.75,
+  "0.30": 1107.3,
+  "0.35": 1291.85,
+  "0.40": 1476.4,
+  "0.45": 1660.95,
+  "0.50": 1845.5,
+  "0.55": 1660.9499999999998,
+  "0.60": 1476.4,
+  "0.65": 1291.85,
+  "0.70": 1107.3000000000002,
+  "0.75": 922.75,
+  "0.80": 738.1999999999998,
+  "0.85": 553.6500000000001,
+  "0.90": 369.0999999999999,
+  "0.95": 184.55000000000015
+ },
+ "full_rate": {
+  "qr=1, D=10": {
+   "tests_per_validator_month": 1.0,
+   "mean_delay_months": 1.0,
+   "unavailable": 0.09090909090909091,
+   "proposer_gas_usd": 745.17236451525,
+   "validators_gas_usd": 455.31034152240005,
+   "gas_total_usd": 1200.4827060376501,
+   "transfers_usd": 0.0,
+   "proposer_outlay_usd": 745.17236451525,
+   "stake_mean": 2.2764000000000006,
+   "stake_p99": 4.336
+  }
+ },
+ "safety": {
+  "N=3, eps=1e-06": {
+   "unavailable_max": 0.010000000000000002,
+   "tests_per_validator_month": 9.899999999999999,
+   "decoys_per_month_at_q1": 29.699999999999996
+  },
+  "N=3, eps=1e-09": {
+   "unavailable_max": 0.0010000000000000005,
+   "tests_per_validator_month": 99.89999999999996,
+   "decoys_per_month_at_q1": 299.6999999999999
+  },
+  "N=5, eps=1e-06": {
+   "unavailable_max": 0.06309573444801932,
+   "tests_per_validator_month": 1.4848931924611137,
+   "decoys_per_month_at_q1": 7.424465962305568
+  },
+  "N=5, eps=1e-09": {
+   "unavailable_max": 0.01584893192461113,
+   "tests_per_validator_month": 6.209573444801935,
+   "decoys_per_month_at_q1": 31.04786722400967
+  },
+  "N=10, eps=1e-06": {
+   "unavailable_max": 0.251188643150958,
+   "tests_per_validator_month": 0.2981071705534973,
+   "decoys_per_month_at_q1": 2.9810717055349727
+  },
+  "N=10, eps=1e-09": {
+   "unavailable_max": 0.1258925411794167,
+   "tests_per_validator_month": 0.6943282347242816,
+   "decoys_per_month_at_q1": 6.943282347242816
+  },
+  "N=20, eps=1e-06": {
+   "unavailable_max": 0.5011872336272722,
+   "tests_per_validator_month": 0.09952623149688798,
+   "decoys_per_month_at_q1": 1.9905246299377597
+  },
+  "N=20, eps=1e-09": {
+   "unavailable_max": 0.3548133892335754,
+   "tests_per_validator_month": 0.18183829312644542,
+   "decoys_per_month_at_q1": 3.6367658625289083
+  },
+  "N=30, eps=1e-06": {
+   "unavailable_max": 0.6309573444801932,
+   "tests_per_validator_month": 0.05848931924611135,
+   "decoys_per_month_at_q1": 1.7546795773833406
+  },
+  "N=30, eps=1e-09": {
+   "unavailable_max": 0.5011872336272722,
+   "tests_per_validator_month": 0.09952623149688798,
+   "decoys_per_month_at_q1": 2.9857869449066397
+  }
+ }
+}

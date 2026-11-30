@@ -1,0 +1,83 @@
+{
+ "pod": [
+  {
+   "identities": 1,
+   "split": true,
+   "operator_stake_eth": 10.0,
+   "epochs": 400,
+   "executions": 400,
+   "claims": 151,
+   "income_eth": 7.9,
+   "income_per_epoch": 0.01975
+  },
+  {
+   "identities": 2,
+   "split": true,
+   "operator_stake_eth": 10.0,
+   "epochs": 400,
+   "executions": 400,
+   "claims": 178,
+   "income_eth": 7.1,
+   "income_per_epoch": 0.01775
+  },
+  {
+   "identities": 4,
+   "split": true,
+   "operator_stake_eth": 10.0,
+   "epochs": 400,
+   "executions": 400,
+   "claims": 155,
+   "income_eth": 5.7,
+   "income_per_epoch": 0.01425
+  },
+  {
+   "identities": 2,
+   "split": false,
+   "operator_stake_eth": 20.0,
+   "epochs": 400,
+   "executions": 400,
+   "claims": 266,
+   "income_eth": 12.0,
+   "income_per_epoch": 0.03
+  },
+  {
+   "identities": 4,
+   "split": false,
+   "operator_stake_eth": 40.0,
+   "epochs": 400,
+   "executions": 400,
+   "claims": 410,
+   "income_eth": 17.2,
+   "income_per_epoch": 0.043
+  }
+ ],
+ "sampling": [
+  {
+   "mechanism": "rat",
+   "epochs": 400,
+   "operator_selected": 160,
+   "share": 0.4,
+   "penalized": 0,
+   "stake_share": 0.25,
+   "identity_share": 0.4
+  },
+  {
+   "mechanism": "kbrat",
+   "epochs": 400,
+   "operator_selected": 100,
+   "share": 0.25,
+   "penalized": 0,
+   "stake_share": 0.25,
+   "identity_share": 0.4
+  },
+  {
+   "mechanism": "decoy",
+   "epochs": 400,
+   "operator_selected": 160,
+   "share": 0.4,
+   "penalized": 0,
+   "stake_share": 0.25,
+   "identity_share": 0.4
+  }
+ ]
+}

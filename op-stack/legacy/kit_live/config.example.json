@@ -1,0 +1,28 @@
+{
+  "l1_rpc": "http://127.0.0.1:8545",
+  "rollup_rpc": "http://127.0.0.1:9545",
+  "factory": "0xDisputeGameFactoryProxy",
+  "game_type": 0,
+  "keys": {
+    "deployer": "0x...",
+    "proposer": "0x...",
+    "issuer": "0x...",
+    "keeper": "0x...",
+    "validators": ["0x...", "0x...", "0x..."]
+  },
+  "params": {
+    "sample_bps": 10000,
+    "bond_eth": 1.0,
+    "reward_eth": 0.0,
+    "deposit_eth": 1.0,
+    "verdict_seconds": 120,
+    "max_window_seconds": 3600,
+    "max_reveal_seconds": 600,
+    "stake_eth": 10.0
+  },
+  "proposal_interval_seconds": 60,
+  "decoy_rate_per_step": 0.02,
+  "strategies": ["honest", "honest", "mirror"],
+  "run_own_proposer": true,
+  "challenge_all": true
+}

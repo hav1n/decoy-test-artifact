@@ -1,0 +1,7 @@
+drill 89284 {'commit': 296271, 'verdict': 48835, 'settle': 71407, 'precommit': 146794, 'defend': 154693, 'bisect': 63477, 'choose': 51065, 'one_step': 53524, 'reveal': 140724}
+combo 110264 {'commit': 533523, 'commit_answer': 75724, 'reveal': 123638, 'settle': 54909, 'verdict': 48835, 'precommit': 146794, 'defend': 154694, 'bisect': 63478, 'choose': 51066, 'one_step': 53526}
+50 {'rounds': 6.0, 'defend': 152201, 'bisect': 62893, 'choose': 52012, 'one_step': 51064, 'verdict': 77214, 'reveal': 137398, 'precommit': 144609, 'settle': 65898, 'game_total': 892695.0}
+200 {'rounds': 8.0, 'defend': 153868, 'bisect': 63132, 'choose': 51305, 'one_step': 52713, 'verdict': 77214, 'reveal': 137402, 'precommit': 144615, 'settle': 65898, 'game_total': 1122077.0}
+800 {'rounds': 10.0, 'defend': 155524, 'bisect': 63918, 'choose': 50875, 'one_step': 54359, 'verdict': 77226, 'reveal': 137410, 'precommit': 144613, 'settle': 65898, 'game_total': 1357813.0}
+3200 {'rounds': 12.0, 'defend': 157195, 'bisect': 65003, 'choose': 50590, 'one_step': 56016, 'verdict': 77226, 'reveal': 137414, 'precommit': 144613, 'settle': 65898, 'game_total': 1600327.0}
+12800 {'rounds': 14.0, 'defend': 158835, 'bisect': 66255, 'choose': 50386, 'one_step': 57672, 'verdict': 77226, 'reveal': 137406, 'precommit': 144615, 'settle': 65898, 'game_total': 1849481.0}

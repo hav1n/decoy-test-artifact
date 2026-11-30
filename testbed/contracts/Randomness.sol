@@ -3,7 +3,7 @@ pragma solidity ^0.8.24;
 
 interface IRandomness { function seed(uint256 outputIndex) external view returns (bytes32); }
 
-/// Production-faithful: keccak(blockhash(n-1) ‖ timestamp ‖ idx) — as in the submitted RAT.
+/// Production-faithful: keccak(blockhash(n-1) ‖ timestamp ‖ idx).
 contract BlockhashRandomness is IRandomness {
     function seed(uint256 outputIndex) external view returns (bytes32) {
         return keccak256(abi.encodePacked(blockhash(block.number - 1), block.timestamp, outputIndex));

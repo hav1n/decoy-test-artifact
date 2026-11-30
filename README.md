@@ -31,11 +31,11 @@ Each part has its own README with setup and commands. Both need Node.js (solc), 
 | Strategies on the real contracts, Table 6 | `op-stack`: `python3 experiments/bench_strategies.py` | `results/strategies.md` |
 | Earlier variant, Section 7.5 | `op-stack`: `python3 -m pytest tests/test_live_variant.py -q`, `experiments/live_*.py` | `results/live_*` |
 | Cost of the full dispute, Section 7.7 | `op-stack`: `python3 experiments/bench_game_depth.py` | `results/game_depth.json` |
-| Designs, Table 4, Figure 2, Appendix C | `op-stack`: `python3 experiments/reward_model.py` | `results/reward_model.md`, `results/fig_reward.png` |
+| Designs, Table 4 | `op-stack`: `python3 experiments/reward_model.py` | `results/reward_model.md`, `results/fig_reward.png` |
 | SMT check, Section 5 | `op-stack`: `python3 analysis/incentives_z3.py` | 37 lines `proved` |
-| Comparison, Table 7 | `testbed`: `python3 experiments/run_seeds.py`, `run_s9.py`, `aggregate.py` | `results/matrix_seeds.md` |
-| Monthly cost, Table 8 | `testbed`: `python3 experiments/run_costs.py`, `normalize_costs2.py` | `results/costs2.json` |
-| Derivation of the strategies, Appendix B | `testbed`: `python3 experiments/threat_enum.py` | `results/threat_enum.md` |
+| Comparison, Table 7 | `testbed`: `python3 experiments/run_seeds.py 0 1`, `run_s9.py`, `aggregate.py`; RAT row: `run_rat2.py 0 1`, `run_rat2.py aggregate` | `results/matrix_seeds.md`, `results/rat2_row.md` |
+| Monthly cost, Table 8 | `testbed`: `python3 experiments/run_costs.py`, `normalize_costs2.py`; RAT row: `run_rat2.py costs` | `results/costs2.json`, `results/costs_rat2.json` |
+| Derivation of the strategies, Appendix | `testbed`: `python3 experiments/threat_enum.py` | `results/threat_enum.md` |
 
 ## Not covered
 

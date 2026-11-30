@@ -1,4 +1,4 @@
-"""RAT mechanism runner (submitted design)."""
+"""RAT mechanism runner (closest-key response)."""
 from eth_abi import encode
 from .state import SortedMerkle
 from .harness import b32, ETH

@@ -1,4 +1,4 @@
-"""Smoke tests: RAT ported behind IAttentionMechanism reproduces the submitted paper's behaviour.
+"""Smoke tests: RAT ported behind IAttentionMechanism behaves as designed.
 
 Each test is one cell (or spec check) of the mechanism x strategy matrix.
 """
@@ -73,7 +73,7 @@ def test_S1_mirror_passes_in_FRAUD_epoch_and_honest_cannot_dispute():
 
 
 def test_SPEC_GAP_honest_validator_in_fraud_epoch():
-    """Spec gap in the submitted RAT: in a fraud epoch the honest validator's local state differs
+    """Gap of the closest-key RAT: in a fraud epoch the honest validator's local state differs
     from the posted root. It answers from its true state; a mirror (holding the posted state) can
     dispute it (non-inclusion or closer key) and the honest validator is slashed. No exemption exists."""
     tb, chain = make()

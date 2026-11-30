@@ -96,6 +96,8 @@ ok += [
  prove("Prop. identities: without a reward, further identities never pay", -kk * dd <= -dd, kk >= 1, dd >= 0),
 ]
 beta, b, rho = Reals("beta b rho")
-ok.append(prove("Gain from fraud: taking beta and staying silent beats disputing iff beta >= b + rho B",
-                (beta - rho * B >= b) == (beta >= b + rho * B), 0 <= rho, rho <= 1, b >= 0))
+# A silent validator still gives a verdict. Attesting loses B if the fraud is defeated (rho), flagging if it succeeds.
+silent = If(rho <= 1 - rho, rho, 1 - rho) * B
+ok.append(prove("Gain from fraud: silence with the better verdict beats disputing iff beta >= b + min(rho, 1 - rho) B",
+                (mx(beta - rho * B, beta - (1 - rho) * B) >= b) == (beta >= b + silent), 0 <= rho, rho <= 1, b >= 0))
 print(f"\n{sum(ok)} of {len(ok)} statements proved")

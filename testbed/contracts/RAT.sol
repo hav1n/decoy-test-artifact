@@ -7,15 +7,16 @@ import "./StateProof.sol";
 import "./Randomness.sol";
 
 /// @title RAT — Randomized Attention Test, ported behind IAttentionMechanism
-/// @notice Faithful to the submitted design (arXiv 2505.24393 §4, §8):
+/// @notice RAT with a closest-key response. The public description (arXiv 2505.24393v2) asks for the two
+///   children of the state root; this contract asks for a key and lets anyone dispute it with a proof.
 ///   trigger  : seed mod M == 0
 ///   target   : validators[seed mod N]   (uniform)
 ///   challenge: closest key to t := seed in the state trie rooted at stateRoot
 ///   response : key only, bond pre-deducted and refunded on submission (optimistic)
 ///   disputes : (1) non-inclusion proof of the submitted key
-///              (2) a strictly closer included key        [strict, as submitted — see KBRAT for tie fix]
+///              (2) a strictly closer included key        [strict — see KBRAT for the tie fix]
 ///   penalties: timeout => bond burned (c_off); successful dispute => s_D slashed post hoc, paid to disputer
-///   No fraud-epoch exemption (spec gap, documented).
+///   No fraud-epoch exemption.
 contract RAT is IAttentionMechanism {
     struct Instance {
         uint256 outputIndex; bytes32 stateRoot; bytes32 target; address validator;
@@ -31,7 +32,7 @@ contract RAT is IAttentionMechanism {
     uint256 public immutable sD;       // dispute slash/reward
     uint64  public immutable tResp;    // seconds
     uint64  public immutable tDis;     // seconds
-    bool    public immutable weighted; // selection mode (false = submitted design)
+    bool    public immutable weighted; // selection mode (false = uniform)
 
     mapping(bytes32 => Instance) public inst;
     uint256 public triggered;

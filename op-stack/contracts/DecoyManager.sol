@@ -220,9 +220,14 @@ contract DecoyManager {
     function expire(uint256 id) external idle {
         Ann storage A = anns[id];
         require(A.state == OPEN && block.timestamp > uint256(A.respondBy) + tAct, "state");
-        if (A.verdict == 0) _fail(id, A, 1);
-        else { registry.unlock(A.validator, bond); A.state = DONE; A.outcome = 5; emit Settled(id, A.validator, 5); }
-        _pay(proposer, rootBond);
+        if (A.verdict == 0) { _fail(id, A, 1); _pay(proposer, rootBond); }
+        else {
+            // The proposer saw a verdict and then neither launched nor declared. It forfeits the root bond to the
+            // validator, so that an announcement cannot be used to read a verdict for free.
+            address v = A.validator;
+            registry.unlock(v, bond); A.state = DONE; A.outcome = 5; emit Settled(id, v, 5);
+            _pay(v, rootBond);
+        }
     }
 
     // ---------- settlement by the outcome of the game ----------

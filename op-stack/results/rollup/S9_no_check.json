@@ -1,0 +1,25 @@
+{
+ "strategy": "S9_no_check",
+ "outcomes": {
+  "fraud": {
+   "slashed": 20
+  },
+  "honest": {
+   "passed": 60
+  },
+  "decoy": {
+   "slashed": 20
+  }
+ },
+ "payoff_eth": {
+  "fraud": -20.0,
+  "honest": 0.0,
+  "decoy": -20.0
+ },
+ "payoff_eth_total": -40.0,
+ "l2_blocks_per_proposal": 30,
+ "l2_txs_per_proposal": 600,
+ "l2_gas_per_proposal": 16033341.4,
+ "seconds_to_answer_mean": 0.6936105398000086,
+ "seconds_to_answer_max": 1.3712208389999887
+}

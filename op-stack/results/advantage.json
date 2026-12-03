@@ -1,0 +1,51 @@
+{
+ "n": 600,
+ "delta": 0.3333333333333333,
+ "runs": {
+  "independent, endpoint serves the correct root": {
+   "decoys": 212,
+   "call": {
+    "advantage": 0.0,
+    "se": 0.0
+   },
+   "schedule": {
+    "advantage": -0.08073726728260366,
+    "se": 0.05792889580701877
+   },
+   "endpoint": {
+    "advantage": 1.0,
+    "se": 0.0
+   }
+  },
+  "independent, endpoint serves the decoy": {
+   "decoys": 212,
+   "call": {
+    "advantage": 0.0,
+    "se": 0.0
+   },
+   "schedule": {
+    "advantage": -0.08073726728260366,
+    "se": 0.05792889580701877
+   },
+   "endpoint": {
+    "advantage": 0.0,
+    "se": 0.0
+   }
+  },
+  "no_repeat, endpoint serves the correct root": {
+   "decoys": 157,
+   "call": {
+    "advantage": 0.0,
+    "se": 0.0
+   },
+   "schedule": {
+    "advantage": 0.36986301369863017,
+    "se": 0.032622397885795656
+   },
+   "endpoint": {
+    "advantage": 1.0,
+    "se": 0.0
+   }
+  }
+ }
+}

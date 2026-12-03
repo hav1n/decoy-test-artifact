@@ -70,6 +70,7 @@ class Chain:
             if allow_fail: return None
             raise
         r = self.w3.eth.wait_for_transaction_receipt(h)
+        self.last_receipt = r
         if r["status"] != 1:
             if allow_fail: return None
             raise AssertionError(f"tx failed: {label}")

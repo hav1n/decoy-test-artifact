@@ -173,15 +173,29 @@ def test_game_that_another_party_created_first_is_adopted():
     c.stop()
 
 
-def test_proposer_that_does_nothing_releases_the_validator():
+def test_proposer_that_does_nothing_after_a_verdict_releases_the_validator_and_forfeits_the_root_bond():
     c = chain(gas_price=0)
     b0 = c.bal(c.proposer)
     i, v = c.announce(root(1), 2000)
+    v0 = c.bal(v)
     c.tx(c.manager.functions.attest(i), v)
     with pytest.raises(Exception): c.tx(c.manager.functions.expire(i), c.acc[9])
     c.warp(HOUR + DAY + 1)
     c.tx(c.manager.functions.expire(i), c.acc[9], label="expire")
-    assert c.ann(i)["outcome"] == 5 and c.stake(v) == 10 * ETH and c.bal(c.proposer) == b0
+    assert c.ann(i)["outcome"] == 5 and c.stake(v) == 10 * ETH
+    assert c.bal(c.proposer) == b0 - c.INIT_BOND and c.bal(v) == v0 + c.INIT_BOND
+    c.stop()
+
+
+def test_expiry_without_a_verdict_fails_the_validator_and_returns_the_root_bond():
+    c = chain(gas_price=0)
+    b0 = c.bal(c.proposer)
+    i, v = c.announce(root(1), 2000)
+    v0 = c.bal(v)
+    c.warp(HOUR + DAY + 1)
+    c.tx(c.manager.functions.expire(i), c.acc[9], label="expire")
+    assert c.ann(i)["outcome"] == 1 and c.stake(v) == 9 * ETH
+    assert c.bal(c.proposer) == b0 and c.bal(v) == v0
     c.stop()
 
 

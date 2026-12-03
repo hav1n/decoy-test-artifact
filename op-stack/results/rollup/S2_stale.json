@@ -1,0 +1,25 @@
+{
+ "strategy": "S2_stale",
+ "outcomes": {
+  "fraud": {
+   "passed": 20
+  },
+  "honest": {
+   "slashed": 60
+  },
+  "decoy": {
+   "passed": 20
+  }
+ },
+ "payoff_eth": {
+  "fraud": 0.0,
+  "honest": -60.0,
+  "decoy": 0.0
+ },
+ "payoff_eth_total": -60.0,
+ "l2_blocks_per_proposal": 30,
+ "l2_txs_per_proposal": 600,
+ "l2_gas_per_proposal": 16033341.4,
+ "seconds_to_answer_mean": 3.351140005634079e-06,
+ "seconds_to_answer_max": 9.144999921772978e-06
+}

@@ -1,0 +1,25 @@
+{
+ "strategy": "S0_offline",
+ "outcomes": {
+  "fraud": {
+   "timeout": 20
+  },
+  "honest": {
+   "timeout": 60
+  },
+  "decoy": {
+   "timeout": 20
+  }
+ },
+ "payoff_eth": {
+  "fraud": -20.0,
+  "honest": -60.0,
+  "decoy": -20.0
+ },
+ "payoff_eth_total": -100.0,
+ "l2_blocks_per_proposal": 30,
+ "l2_txs_per_proposal": 600,
+ "l2_gas_per_proposal": 16033341.4,
+ "seconds_to_answer_mean": 1.629360002652902e-06,
+ "seconds_to_answer_max": 8.088999948085984e-06
+}

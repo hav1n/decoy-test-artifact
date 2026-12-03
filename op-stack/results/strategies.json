@@ -40,7 +40,7 @@
   "payoff_eth_total": -100.0
  },
  {
-  "strategy": "S1_mirror",
+  "strategy": "S1_S3_mirror_decoy_served",
   "outcomes": {
    "honest": {
     "passed": 60
@@ -58,6 +58,26 @@
    "decoy": -20.0
   },
   "payoff_eth_total": -40.0
+ },
+ {
+  "strategy": "S1_S3_mirror_decoy_not_served",
+  "outcomes": {
+   "honest": {
+    "passed": 60
+   },
+   "fraud": {
+    "slashed": 20
+   },
+   "decoy": {
+    "passed": 20
+   }
+  },
+  "payoff_eth": {
+   "honest": 0.0,
+   "fraud": -20.0,
+   "decoy": 0.0
+  },
+  "payoff_eth_total": -20.0
  },
  {
   "strategy": "S2_stale",
@@ -78,26 +98,6 @@
    "decoy": 0.0
   },
   "payoff_eth_total": -60.0
- },
- {
-  "strategy": "S3_root_only",
-  "outcomes": {
-   "honest": {
-    "passed": 60
-   },
-   "fraud": {
-    "slashed": 20
-   },
-   "decoy": {
-    "slashed": 20
-   }
-  },
-  "payoff_eth": {
-   "honest": 0.0,
-   "fraud": -20.0,
-   "decoy": -20.0
-  },
-  "payoff_eth_total": -40.0
  },
  {
   "strategy": "S4_outsource",

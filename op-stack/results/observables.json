@@ -1,0 +1,81 @@
+{
+ "n": 400,
+ "decoys": 213,
+ "real": 187,
+ "categorical": {
+  "sender": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "target": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "value": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "selector": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "calldata_len": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "n_logs": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "topics": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "log_data_len": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "state": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  },
+  "window": {
+   "decoy_values": 1,
+   "real_values": 1,
+   "same": true
+  }
+ },
+ "numeric": {
+  "gas_used": {
+   "mean_decoy": 110307.74647887323,
+   "mean_real": 110227.36898395722,
+   "min": 110206,
+   "max": 127330,
+   "ks": 0.022068238306846427,
+   "p": 0.9999999998064737
+  },
+  "calldata_zero_bytes": {
+   "mean_decoy": 105.21126760563381,
+   "mean_real": 105.2192513368984,
+   "min": 105,
+   "max": 107,
+   "ks": 0.022068238306846455,
+   "p": 0.9999999998064737
+  },
+  "gas_used_by_previous_kind": {
+   "mean_after_decoy": 110227.23943661971,
+   "mean_after_real": 110227.6129032258,
+   "ks": 0.037180069665303656,
+   "p": 0.9989484671600858
+  }
+ }
+}

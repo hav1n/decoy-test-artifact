@@ -1,0 +1,97 @@
+{
+ "runs": [
+  {
+   "l2_blocks": 30,
+   "l2_txs": 600,
+   "l2_gas": 16048524,
+   "batch_gas_l1": 3023630,
+   "check_seconds": 0.273429157999999,
+   "mirror_seconds": 0.004879998999967938
+  },
+  {
+   "l2_blocks": 30,
+   "l2_txs": 600,
+   "l2_gas": 15792144,
+   "batch_gas_l1": 2994600,
+   "check_seconds": 0.2790145509998183,
+   "mirror_seconds": 0.003328323999994609
+  },
+  {
+   "l2_blocks": 30,
+   "l2_txs": 600,
+   "l2_gas": 15937788,
+   "batch_gas_l1": 3044980,
+   "check_seconds": 0.28033735799999704,
+   "mirror_seconds": 0.003208271999938006
+  },
+  {
+   "l2_blocks": 300,
+   "l2_txs": 6000,
+   "l2_gas": 160892260,
+   "batch_gas_l1": 30666140,
+   "check_seconds": 3.0506608069999857,
+   "mirror_seconds": 0.004462672999807182
+  },
+  {
+   "l2_blocks": 300,
+   "l2_txs": 6000,
+   "l2_gas": 160248336,
+   "batch_gas_l1": 30611650,
+   "check_seconds": 4.46134186900008,
+   "mirror_seconds": 0.0077027699999234756
+  },
+  {
+   "l2_blocks": 300,
+   "l2_txs": 6000,
+   "l2_gas": 159703052,
+   "batch_gas_l1": 30623770,
+   "check_seconds": 4.664491704000056,
+   "mirror_seconds": 0.0099916280000798
+  },
+  {
+   "l2_blocks": 1800,
+   "l2_txs": 36000,
+   "l2_gas": 961873548,
+   "batch_gas_l1": 184000400,
+   "check_seconds": 45.40720171000021,
+   "mirror_seconds": 0.013494072999947093
+  },
+  {
+   "l2_blocks": 1800,
+   "l2_txs": 36000,
+   "l2_gas": 962485948,
+   "batch_gas_l1": 184186770,
+   "check_seconds": 77.80048800800023,
+   "mirror_seconds": 0.021721977000197512
+  }
+ ],
+ "mean": [
+  {
+   "l2_blocks": 30,
+   "l2_txs": 600,
+   "l2_gas": 15926152.0,
+   "check_seconds": 0.27759368899993814,
+   "mirror_seconds": 0.003805531666633518,
+   "ratio": 72.94478493868517,
+   "gas_per_second": 57372168.860811345
+  },
+  {
+   "l2_blocks": 300,
+   "l2_txs": 6000,
+   "l2_gas": 160281216.0,
+   "check_seconds": 4.05883146000004,
+   "mirror_seconds": 0.007385690333270152,
+   "ratio": 549.553430600294,
+   "gas_per_second": 39489497.79747652
+  },
+  {
+   "l2_blocks": 1800,
+   "l2_txs": 36000,
+   "l2_gas": 962179748.0,
+   "check_seconds": 61.60384485900022,
+   "mirror_seconds": 0.017608025000072303,
+   "ratio": 3498.6232049731448,
+   "gas_per_second": 15618826.230769379
+  }
+ ]
+}
